@@ -1,0 +1,45 @@
+header {
+    background-color: #FFF600;
+    margin: 0px;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    padding-top: 15px;
+}
+
+h1 {
+    padding-bottom: 15px;
+    margin: 0px;
+}
+
+main img {
+    width: 400px;
+    height: 400px;
+    padding: 10px;
+}
+
+main p {
+    float: right;
+    width: 400px;
+    font-size: 20px;
+}
+
+main {
+    background-color: #f5f3ba;
+}
+
+body {
+    padding: 0px;
+}
+
+footer {
+    background-color: #FFF600;
+    padding: 5px;
+}
+
+footer p {
+    background-color: #ffd000;
+    margin: 0px;
+}
